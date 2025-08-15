@@ -5,7 +5,7 @@ import threading
 import tkinter as tk
 from tkinter import scrolledtext, messagebox
 
-API_KEY = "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"  # Replace with your OpenRouter API key
+API_KEY = "YOUR-API-KEY"  # Replace with your OpenRouter API key
 MODEL = "google/gemma-3-12b-it"
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
@@ -114,3 +114,4 @@ output_text = scrolledtext.ScrolledText(root, width=90, height=20)
 output_text.pack(pady=5)
 
 root.mainloop()
+
